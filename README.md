@@ -1,6 +1,7 @@
 # Mountaineer Vehicle Shipping
 
-Static website for Mountaineer Vehicle Shipping. No build step: plain HTML pages, one shared `styles.css`, and `logo.png`.
+Static website for Mountaineer Vehicle Shipping (mountaineervehicletransport.com). No build step: plain HTML pages,
+one shared `styles.css`, `logo.png`, `favicon.png`, and the hero photo and service icons in `assets/`.
 
 ## Pages
 
@@ -33,8 +34,7 @@ Search the repo for `[` to find the placeholders still to fill in:
 - `[RATING]`, `[NUMBER]`, `[GOOGLE REVIEWS LINK]` and the customer review cards
 - Deposit, payment, cancellation, military discount and claims policies
 - `[EFFECTIVE DATE]`, `[STATE]` and the other bracketed terms in Privacy and Terms (have a lawyer review both pages)
-- `siteLabel` in `PQ_CONFIG` (`[YOUR DOMAIN]`)
-- Add this site's domain to the Google Maps key's referrer restrictions (ZIP suggestions)
+- Add `mountaineervehicletransport.com` to the Google Maps key's allowed referrers (ZIP and address suggestions)
 
 ## Hosting
 

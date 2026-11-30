@@ -4,7 +4,7 @@
 // The lead-source key is read from an env var if set (recommended), else this default.
 // To use an env var: Cloudflare dashboard -> your Pages project -> Settings ->
 // Environment variables -> add  BEROCKER_LEAD_KEY = <your lead source key>
-const DEFAULT_KEY = '6af51e0a44efb';   // <-- the "AD number" for THIS website (BeRocker Lead Source key)
+const DEFAULT_KEY = '6b0d9fa0b6b9c';   // <-- the "AD number" for THIS website (BeRocker Lead Source key)
 
 export async function onRequest(context) {
   const { request, params, env } = context;
